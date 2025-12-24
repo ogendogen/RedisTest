@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="PokemonModule/PokemonModule.csproj" />
   <Project Path="RedisTest/RedisTest.csproj" />
 </Solution>
