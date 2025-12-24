@@ -22,6 +22,6 @@ public class PokemonService : IPokemonService
         var response = await _httpClient.GetAsync($"pokemon/{id}");
         var content = await response.Content.ReadAsStringAsync(cancellationToken);
         response.EnsureSuccessStatusCode();
-        return JsonSerializer.Deserialize<Pokemon>(content)!;
+        return JsonSerializer.Deserialize<Pokemon>(content, new JsonSerializerOptions() { PropertyNameCaseInsensitive = true })!;
     }
 }

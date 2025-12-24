@@ -12,7 +12,7 @@ public static class DistributedCacheExtension
         services.AddDistributedRedisCache(options =>
         {
             options.Configuration =
-                configuration.GetConnectionString("Redis");
+                configuration["Redis:ConnectionString"];
             options.InstanceName =
                 configuration["Redis:InstanceName"];
         });
