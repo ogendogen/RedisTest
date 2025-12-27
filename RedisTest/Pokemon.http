@@ -1,0 +1,13 @@
+@RedisTest_HostAddress = http://localhost:5231
+
+### Get Pokemon by ID
+GET {{RedisTest_HostAddress}}/api/pokemon/1
+Accept: application/json
+
+### Get Pokemon by ID (Pikachu)
+GET {{RedisTest_HostAddress}}/api/pokemon/25
+Accept: application/json
+
+### Get Pokemon by ID (Charizard)
+GET {{RedisTest_HostAddress}}/api/pokemon/6
+Accept: application/json
